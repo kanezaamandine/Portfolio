@@ -4,10 +4,10 @@ import { useState, useEffect, useCallback } from 'react';
 import Image from "next/image";
 
 const cardData = [
-  { id: 1, title: "", quote: "", client: "", imagePath: "/images/image2.png" },
-  { id: 2, title: "", quote: "", client: "", imagePath: "/images/image2.png" },
-  { id: 3, title: "", quote: "", client: "", imagePath: "/images/image2.png" },
-  { id: 4, title: "", quote: "", client: "", imagePath: "/images/image2.png" },
+  { id: 1, title: "", quote: "", client: "", imagePath: "/images/image1.jpg" },
+  { id: 2, title: "", quote: "", client: "", imagePath: "/images/image3.jpg" },
+  { id: 3, title: "", quote: "", client: "", imagePath: "/images/image4.jpg" },
+  { id: 4, title: "", quote: "", client: "", imagePath: "/images/image5.jpg" },
 ];
 
 interface CardData {

@@ -18,7 +18,7 @@ const projects = [
         tag: "Ride sharing",
         title: "Rwanda Rides",
         description: "Connecting riders and drivers across Rwanda with a seamless, reliable transportation platform.",
-        image: "/images/project.png"
+        image: "/images/ride.png"
     }
 ];
 
