@@ -91,7 +91,7 @@ export default function Contact() {
 
         <h1 className="text-center text-5xl md:text-6xl lg:text-7xl font-thin mb-16">
           <span className="text-transparent bg-clip-text bg-[linear-gradient(180deg,#FF6B35_0%,#FF6B35_30%,#FFFFFF_100%)]">
-            Let's connect and design
+            Let's connect and develop
           </span>
         </h1>
 

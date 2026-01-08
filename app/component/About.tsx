@@ -143,7 +143,7 @@ export default function About() {
     };
   };
 
-  const skillLabels = ["UI/UX Design", "Graphic Design", "Brands Design", "Creative Strategy"];
+  const skillLabels = ["Frontend", "Backend", "Databases", "UI/UX Design"];
 
   return (
     <div 
@@ -159,10 +159,7 @@ export default function About() {
       </div>
       
       <p className="text-[#FFFFFF99] max-w-3xl mx-auto text-center px-6 text-sm sm:text-base md:text-lg leading-relaxed">
-        I am a product and brand designer dedicated to creating beautiful,
-        user-centered solutions. With strong foundation in UI/UX and a deep love
-        for minimal yet impactful visuals, I help business start-ups transform
-        ideas into interactive experience that truly connect with users.
+        I'm a software developer passionate about building reliable and efficient applications with a strong foundation in modern web technologies and a focus on clean maintainable code. I develop solutions that solve real challenges and help teams achieve their goals. My experience spans frontend development and backend systems.
       </p>
       
       <div className="flex justify-center my-8">

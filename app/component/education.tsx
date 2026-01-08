@@ -12,8 +12,6 @@ const educationData = [
 
 const workData = [
   { year: "2024-2025", role: "Co-founder, Blink-Tech", description: "Providing innovative tech solutions that help brands communicate visually and digitally." },
-  { year: "2024-2025", role: "Co-founder, Blink-Tech", description: "Providing innovative tech solutions that help brands communicate visually and digitally." },
-  { year: "2024-2025", role: "Co-founder, Blink-Tech", description: "Providing innovative tech solutions that help brands communicate visually and digitally." },
 ];
 
 const tags = [
@@ -23,8 +21,8 @@ const tags = [
 ];
 
 const faqs = [
-  { question: "Why should you choose me instead of a freelancer?", answer: "I bring a blend of design excellence, technical precision, and startup hustle. Unlike typical freelancers, I co-founded Blink-Tech and built Sapient from scratch — meaning I deliver end-to-end solutions with ownership, speed, and scalability." },
-  { question: "How do we price your project the expected budget.", answer: "I offer transparent, value-based pricing. We start with your goals and budget, then craft a custom package — no hidden fees, no bloated scopes. You get premium quality at fair rates." },
+  { question: "What sets my development approach apart from other developers?", answer: "I combine technical expertise with design thinking to deliver comprehensive solutions. My experience spans full-stack development, UI/UX design, and system architecture, ensuring your project is both functionally robust and user-centered." },
+  { question: "How do I ensure project quality and timely delivery?", answer: "I follow industry best practices including agile methodologies, code reviews, and iterative design processes. Every project includes thorough testing, documentation, and performance optimization to ensure scalable, maintainable solutions." },
   { question: "Why should you choose me as your very first choice?", answer: "Because I don’t just design — I solve problems. From Rwanda Coding Academy to leading UI/UX at Blink-Tech, I’ve trained to think in systems, not just screens. Your project gets strategy, not just aesthetics." },
   { question: "Why should you choose me as your very first choice?", answer: "Repeat clients choose me because I overdeliver. Every project includes free revisions, performance insights, and post-launch support. I’m not done when the design is — I’m done when you succeed." },
 ];
@@ -280,7 +278,7 @@ export default function Education() {
                       Hire Me
                     </a>
                     <a href="#" className="inline-flex items-center justify-center px-6 py-3 bg-white/10 backdrop-blur-sm text-white font-medium rounded-full border border-white/20 hover:bg-white/20 transition-colors duration-200">
-                      View Design
+                      Site Preview
                     </a>
                   </div>
                 </motion.div>

@@ -4,9 +4,9 @@ import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion';
 
 const skills = [
   { name: 'UI/UX Design', percentage: 90 },
-  { name: 'Logo Design', percentage: 75 },
-  { name: 'Brand Design', percentage: 85 },
-  { name: '3D Design', percentage: 80 },
+  { name: 'React', percentage: 85 },
+  { name: 'Node.js', percentage: 75 },
+  { name: 'Python/TensorFlow/PyTorch', percentage: 70 },
 ];
 
 const otherSkills = [
@@ -15,10 +15,10 @@ const otherSkills = [
 ];
 
 const progressSkills = [
-  { name: 'Figma', value: 90 },
-  { name: 'Blender', value: 85 },
-  { name: 'Soundmachines', value: 75 },
-  { name: 'Photoshop', value: 65 },
+  { name: 'Design', value: 90 },
+  { name: 'Frontend', value: 87 },
+  { name: '3D Modeling', value: 75 },
+  { name: 'Backend', value: 40 },
 ];
 
 const CircularProgress = ({ percentage, label }: { percentage: number; label: string }) => {

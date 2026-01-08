@@ -100,15 +100,30 @@ export default function HeroSection() {
         transition={{ duration: 0.6, delay: 0.5 }}
         className="flex justify-center w-full mb-8 md:mb-12"
       >
-        <motion.p 
-          className="text-white/80 text-center text-sm sm:text-base border border-white/50 rounded-full bg-black backdrop-blur-sm px-4 py-2 cursor-pointer hover:bg-white/10 shadow shadow-[#EA3402] transition-colors"
-          whileHover={{ scale: 1.05 }}
-          whileTap={{ scale: 0.95 }}
-          animate={{ y: [0, -8, 0] }}
-          transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
-        >
-          Hello fam!👋
-        </motion.p>
+        <div className="flex flex-col sm:flex-row gap-4 items-center">
+          <motion.p 
+            className="text-white/80 text-center text-sm sm:text-base border border-white/50 rounded-full bg-black backdrop-blur-sm px-4 py-2 cursor-pointer hover:bg-white/10 shadow shadow-[#EA3402] transition-colors"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            animate={{ y: [0, -8, 0] }}
+            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+          >
+            Hello fam!👋
+          </motion.p>
+          
+          <motion.a
+            href="https://kanezaportfolio.framer.website"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-white/80 text-center text-sm sm:text-base border border-[#EA3402]/50 rounded-full bg-[#EA3402]/10 backdrop-blur-sm px-4 py-2 cursor-pointer hover:bg-[#EA3402]/20 shadow shadow-[#EA3402] transition-colors"
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+            animate={{ y: [0, -6, 0] }}
+            transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+          >
+            Kaneza Designer Portfolio 👉
+          </motion.a>
+        </div>
       </motion.div>
 
       <div className="flex flex-col md:flex-row items-center md:items-start justify-between w-full max-w-6xl relative">
@@ -155,16 +170,16 @@ export default function HeroSection() {
                   transition: { staggerChildren: 0.08, delayChildren: 1.5 }
                 }
               }}
-              className="text-6xl sm:text-8xl lg:text-[12rem] font-bold leading-none relative z-0"
+              className="text-5xl sm:text-7xl lg:text-[10rem] font-bold leading-none relative z-0 whitespace-nowrap"
             >
-              {"DESIGNER".split("").map((letter, i) => (
+              {"DEVELOPER".split("").map((letter, i) => (
                 <motion.span
                   key={i}
                   variants={{
                     hidden: { opacity: 0, y: 50, rotateX: -90 },
                     visible: { opacity: 1, y: 0, rotateX: 0, transition: { type: "spring", stiffness: 100, damping: 12 } }
                   }}
-                  className={letter === "E" ? "text-[#EA3402] inline-block ml-4" : "inline-block ml-4"}
+                  className={i === 1 || i === 3 ? "text-[#EA3402] inline-block ml-2" : "inline-block ml-2"}
                   style={{ display: 'inline-block' }}
                 >
                   {letter}
@@ -179,7 +194,7 @@ export default function HeroSection() {
               className="flex flex-col gap-8 md:flex-row md:justify-start mt-2 w-full"
             >
               <p className="text-[#FFFFFFCC] max-w-sm text-base mx-auto md:ml-8 md:max-w-xs ">
-                I craft meaningful digital experiences that connect creativity with functionality to help brands stand out through design and seamless user experience.
+                I build scalable efficient software solutions that solve real-world problems and deliver seamless digital experiences through robust cleancode.
               </p>
               {/* <motion.div 
                 initial={{ opacity: 0, scale: 0.8 }}

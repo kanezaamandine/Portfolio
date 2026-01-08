@@ -30,15 +30,20 @@ export default function CallToAction() {
       <div className="max-w-5xl mx-auto relative">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold text-[#FF451A] mb-2">
-            Are you interested?
+            Are you also into design?
           </h2>
-          <p className="flex items-center justify-center gap-2 text-white text-lg md:text-xl font-medium group cursor-pointer transition-colors duration-200 hover:text-[#FF451A]">
+          <a 
+            href="https://kanezaportfolio.framer.website" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 text-white text-lg md:text-xl font-medium group cursor-pointer transition-colors duration-200 hover:text-[#FF451A]"
+          >
             Let&apos;s talk
             <MoveUpRight
               size={20}
               className="transition-transform duration-200 group-hover:translate-x-1 group-hover:-translate-y-1"
             />
-          </p>
+          </a>
         </div>
 
         <div className="relative rounded-2xl overflow-hidden bg-linear-to-br from-[#1A1A1A] to-[#2A2A2A] p-1">
