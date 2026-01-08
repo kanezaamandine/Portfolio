@@ -277,9 +277,9 @@ export default function Education() {
                     <a href="#" className="inline-flex items-center justify-center px-6 py-3 bg-[#FF451A] text-white font-medium rounded-full hover:bg-[#e03e16] transition-colors duration-200">
                       Hire Me
                     </a>
-                    <a href="#" className="inline-flex items-center justify-center px-6 py-3 bg-white/10 backdrop-blur-sm text-white font-medium rounded-full border border-white/20 hover:bg-white/20 transition-colors duration-200">
+                    {/* <a href="#" className="inline-flex items-center justify-center px-6 py-3 bg-white/10 backdrop-blur-sm text-white font-medium rounded-full border border-white/20 hover:bg-white/20 transition-colors duration-200">
                       Site Preview
-                    </a>
+                    </a> */}
                   </div>
                 </motion.div>
               </div>

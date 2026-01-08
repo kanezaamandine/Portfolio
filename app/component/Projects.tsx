@@ -63,9 +63,9 @@ export default function Projects() {
                     <p className='text-white/90 text-sm md:text-base leading-relaxed'>
                         {project.description}
                     </p>
-                    <button className="mt-4 bg-[#EA3402] hover:bg-[#ff4d1a] text-white px-6 py-3 rounded-full cursor-pointer font-medium transition-colors duration-200">
+                    {/* <button className="mt-4 bg-[#EA3402] hover:bg-[#ff4d1a] text-white px-6 py-3 rounded-full cursor-pointer font-medium transition-colors duration-200">
                         Site Review
-                    </button>
+                    </button> */}
                 </motion.div>
 
                 <motion.div 
