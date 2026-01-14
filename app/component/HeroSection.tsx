@@ -112,7 +112,7 @@ export default function HeroSection() {
           </motion.p>
           
           <motion.a
-            href="https://kanezaportfolio.framer.website"
+            href="https://www.kaneza.site/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white/80 text-center text-sm sm:text-base border border-[#EA3402]/50 rounded-full bg-[#EA3402]/10 backdrop-blur-sm px-4 py-2 cursor-pointer hover:bg-[#EA3402]/20 shadow shadow-[#EA3402] transition-colors"

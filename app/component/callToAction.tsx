@@ -33,7 +33,7 @@ export default function CallToAction() {
             Are you also into design?
           </h2>
           <a 
-            href="https://kanezaportfolio.framer.website" 
+            href="https://www.kaneza.site/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 text-white text-lg md:text-xl font-medium group cursor-pointer transition-colors duration-200 hover:text-[#FF451A]"

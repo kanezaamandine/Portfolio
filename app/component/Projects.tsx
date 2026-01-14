@@ -11,7 +11,7 @@ const projects = [
         tag: "Smart journeys",
         title: "InziraLink",
         description: "Redefining movement with smarter, faster, and greener transport solutions.",
-        image: "/images/project.png"
+        image: "/images/inzira.png"
     },
     {
         id: 2,

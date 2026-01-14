@@ -8,22 +8,17 @@ import Image from 'next/image';
 const projects = [
   {
     id: 1,
-    title: 'Sapient',
-    logo: '/images/project.png',
-    image: '/images/project.png',
-  },
-  {
-    id: 2,
     title: 'InziraLink',
     logo: '/images/project.png',
     image: '/images/project.png',
   },
   {
-    id: 3,
-    title: 'Portfolio',
-    logo: '/images/project.png',
-    image: '/images/project.png',
-  }
+    id: 2,
+    title: 'Sapient',
+    logo: '/images/inzira.png',
+    image: '/images/inzira.png',
+  },
+ 
 ];
 
 interface LaptopMockupProps {

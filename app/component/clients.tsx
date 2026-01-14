@@ -8,21 +8,21 @@ const clients = [
   {
     message:
       "Amandine is a talented developer and designer who brings both technical expertise and creative vision to every project. Her full-stack development skills combined with exceptional UI/UX design have transformed our digital presence.",
-    profile: "/images/image.png",
+    profile: "/images/alli.jpg",
     name: "Alliance",
     role: "Product Manager",
   },
   {
     message:
       "Working with Amandine is seamless - she codes clean, maintainable solutions while creating beautiful, user-centered designs. Her ability to bridge development and design makes collaboration effortless and results outstanding.",
-    profile: "/images/image.png",
+    profile: "/images/emma.png",
     name: "Emmanuel",
-    role: "Frontend Developer",
+    role: "Full stack  Developer",
   },
   {
     message:
       "Amandine delivered both robust backend architecture and stunning frontend design for our startup. Her technical problem-solving skills paired with creative design thinking exceeded our expectations. Reliable, innovative, and always on time!",
-    profile: "/images/image.png",
+    profile: "/images/sam.png",
     name: "Samuel",
     role: "Startup Founder",
   },
